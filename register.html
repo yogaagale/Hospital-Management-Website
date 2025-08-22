@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- <link rel="stylesheet" href="style1.css"> -->
+  <style>
+    .body{
+      background-color: yellow;
+    }
+  /* Center card */
+    .login-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 350px;
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+  </style>
+</head>
+<body style="background-color: yellow;">
+ <section id="register" class="py-5 ">
+  <div class="container">
+    <div class="login-card mt-5 mb-0">
+      <h3>HealthCare+</h3>
+      
+      <form id="registerform">
+
+        <label for="username">Full Name:</label>
+        <input type="text"  id="fname" class="form-control" placeholder="Enter Name" required>
+
+        <label for="username">Username:</label>
+        <input type="text" id="uname" class="form-control" placeholder="Enter username" required>
+
+        <label for="password">Password:</label>
+        <input type="password" id="upass" class="form-control" placeholder="Enter password" required>
+
+        <label for="password">Confirm Password:</label>
+        <input type="password" id="ucpass" class="form-control" placeholder="Confirm Password" required>
+
+        <label for="date">Date Of Birth:</label>
+        <input type="date" id="dob" class="form-control" placeholder="Enter DOB" required>
+
+        <label for="mobile number">Mobile Number:</label>
+        <input type="number" id="mnumber" class="form-control" placeholder="Enter Number" required>
+        <br>
+
+        <button type="submit" class="btn btn-primary">Register</button>
+
+        <pre><p class="mt-3 text-center">If You Already User   <a href="login.html">login</a>&nbsp; &nbsp; <a href="index.html">Home</a></p></pre>
+      </form>
+    </div>
+  </div>
+  </section>
+
+<script>
+
+        document.getElementById('registerform').addEventListener("submit",function(event){
+            event.preventDefault();
+            let fname=document.getElementById('fname').value;
+            let uname=document.getElementById('uname').value;
+            let upass=document.getElementById('upass').value;
+            let ucpass=document.getElementById('ucpass').value;
+            let dob=document.getElementById('dob').value;
+            let mnumber=document.getElementById('mnumber').value;
+            console.log(fname,uname,upass,ucpass,dob,mnumber);
+            //  localStorage.setItem('uname',uname);
+            // localStorage.setItem('upass',upass);
+            if(upass===ucpass)
+          {
+            localStorage.setItem('fname',fname);
+            localStorage.setItem('uname',uname);
+            localStorage.setItem('upass',upass);
+            localStorage.setItem('dob',dob);
+            localStorage.setItem('mnumber',mnumber);
+
+            alert("Registered successfully!!!")
+            window.location.href="login.html";
+
+          }
+          else
+          {
+             alert("Password and Confirm password does not match , Try Again")
+          }
+        });
+</script>
+
+</body>
+</html>

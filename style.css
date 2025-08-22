@@ -1,0 +1,84 @@
+.body {
+  background-color: #f8f9fa;
+  
+}
+
+.card {
+  margin-bottom: 20px;
+  width: auto;
+  height: 100px;
+}
+h2{
+    text-align: center;
+    margin-top: 20px;
+    color: #0a0b0c;
+}
+.card1{
+     width: 100;
+     height: auto;
+
+}
+.footer{
+  position: relative;
+  
+}
+   body { 
+      background-color: #f8f9fa; 
+    } 
+    .login-box { 
+      max-width: 350px; 
+      margin: 80px auto; 
+      padding: 30px; 
+      background: white; 
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1); 
+      border-radius: 6px; 
+      /* background-image: url(images/hospital.png); */
+    }
+     .login-card {
+      width: 350px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+      background-image: url('https://via.placeholder.com/350x250'); /* Change to your image URL */
+      background-size: cover;
+      background-position: center;
+      border-radius: 10px;
+      color: white;
+    }
+    .carousel,
+    .carousel-item,
+    .carousel-item img {
+      height: 100vh;
+      max-width: 100%;
+      object-fit: cover;
+      position: relative;
+      margin: auto;
+      overflow: hidden;
+    }
+
+    /* Centered sticky card */
+    .sticky-card {
+      position: top;
+      top: 50%;
+      left: 80%;
+      transform: translate(-50%, -50%);
+      z-index: 10;
+      width: 300px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    }
+   
+
+
+
+
+/* Team images in card */
+
+.team-section img {
+  width: 370px;       /* Set same width */
+  height: 200px;      /* Set same height */
+  object-fit: cover;  /* Crops the image to fit nicely */
+  border-radius: 12px; /* Optional rounded corners */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Optional shadow */
+  margin-bottom: 5px;
+  padding: 0%;
+  gap: 5px;
+}

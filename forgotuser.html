@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forgot Username</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <style>
+    
+  
+    body, html {
+      height: 100%;
+      margin: 0;
+    }
+
+   
+
+    /* Center card */
+    .login-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 350px;
+      background: rgb(90, 159, 90);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    
+
+    .login-card .form-control {
+      margin-bottom: 15px;
+    }
+
+    .login-card .btn {
+      width: 100%;
+    }
+
+    .login-card a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    .login-card a:hover {
+      text-decoration: underline;
+    }
+</style>
+ 
+</head>
+<body>
+
+  <div class="bg-image">
+    <div class="login-card">
+      <h3>Reset Username</h3>
+      
+      <form id="funame">
+        <label for="name">Full Name:</label>
+        <input type="text" id="fname" class="form-control" placeholder="Enter Name" required>
+
+        <label for="date">Birth Date:</label>
+        <input type="date" id="dob" class="form-control" placeholder="Enter DOB" required>
+
+        <label for="number">Mobile Number:</label>
+        <input type="number" id="mnumber" class="form-control" placeholder="Enter Number" required>
+
+        <button type="submit" class="btn btn-primary">Send</button>
+         <pre>Username Send On Registered Mo.No </pre>
+      
+
+      </form>
+    </div>
+  </div>
+ <script>
+        document.getElementById('funame').addEventListener("submit",function(event){
+            event.preventDefault();
+            let fname=document.getElementById('fname').value;
+            let dob=document.getElementById('dob').value;
+            let mnumber=document.getElementById('mnumber').value;
+            console.log(fname,dob,mnumber);
+            
+            let storedfname=localStorage.getItem('fname');
+            let storeddob=localStorage.getItem('dob');
+            let storedmnumber=localStorage.getItem('mnumber');
+            console.log(storedfname,storeddob,storedmnumber);
+            
+           if(fname===storedfname || dob===storeddob || mnumber===storedmnumber)
+           {
+            alert("Username Send Successfully !!");
+            window.location.href="#"
+           }
+           else{
+            alert("Send Failed . Please Check Enter Detail ");
+           }
+        });
+    </script>
+
+</body>
+</html>

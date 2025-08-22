@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forgot Password</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+   
+  
+    body, html {
+      height: 100%;
+      margin: 0;
+    }
+
+   
+
+    /* Center card */
+    .login-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 350px;
+      background: rgb(156, 131, 210);
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    
+
+    .login-card .form-control {
+      margin-bottom: 15px;
+    }
+
+    .login-card .btn {
+      width: 100%;
+    }
+
+    .login-card a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    .login-card a:hover {
+      text-decoration: underline;
+    }
+</style>
+
+  
+</head>
+<body>
+
+  <div class="bg-image">
+    <div class="login-card">
+      <h3>Reset Password</h3>
+      
+      <form id="fpassform">
+        <label for="username">UserName:</label>
+        <input type="text" id="uname" class="form-control" placeholder="Enter UserName">
+
+        <label for="date">Birth Date:</label>
+        <input type="date" id="dob" class="form-control" placeholder="Enter DOB">
+
+        <label for="number">Mobile Number:</label>
+        <input type="number" id="mnumber" class="form-control" placeholder="Enter Number">
+
+        <button type="submit" class="btn btn-primary">Send</button>
+        <pre>             <a href="#">Help Up</a></pre>
+        <p>*Password Send On Register Mobile Number</p>
+
+      </form>
+    </div>
+  </div>
+ <script>
+        document.getElementById('fpassform').addEventListener("submit",function(event){
+            event.preventDefault();
+            let uname=document.getElementById('uname').value;
+            let upass=document.getElementById('dob').value;
+            let mnumber=document.getElementById('mnumber').value;
+            console.log(uname,dob,mnumber);
+            
+            let storeduname=localStorage.getItem('uname');
+            let storeddob=localStorage.getItem('dob');
+            let storedmnumber=localStorage.getItem('mnumber');
+            console.log(storeduname,storeddob,storedmnumber);
+            
+           if(uname===storeduname || dob===storeddob || mnumber===storedmnumber)
+           {
+            alert("Password Send Successfully !!");
+            window.location.href="#"
+           }
+           else{
+            alert("Send Failed . Please Check Enter Detail ");
+           }
+        });
+    </script>
+</body>
+</html>

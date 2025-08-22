@@ -1,0 +1,49 @@
+
+    body, html {
+      height: 100%;
+      margin: 0;
+    }
+
+    /* Background full screen */
+      .bg-image {
+      background-image: url('images/hospital.png'); /* Replace with your own image */
+      background-size: cover;
+      background-position: center;
+      height: 100%;
+      position: relative;
+    } 
+
+    /* Center card */
+    .login-card {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 350px;
+      background: white;
+      border-radius: 10px;
+      padding: 30px;
+      box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .login-card h3 {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .login-card .form-control {
+      margin-bottom: 15px;
+    }
+
+    .login-card .btn {
+      width: 100%;
+    }
+
+    .login-card a {
+      text-decoration: none;
+      color: blue;
+    }
+
+    .login-card a:hover {
+      text-decoration: underline;
+    }

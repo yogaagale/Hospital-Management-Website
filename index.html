@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doctor Slot Booking</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" 
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+     <!-- Navigation Bar -->
+  <nav class="navbar navbar-expand-lg bg-primary p-3 mb-2">
+    <div class="container">
+      <a class="navbar-brand" href="#">HealthCare+</a>
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a href="about.html" class="nav-link">About Us</a>
+        </li>
+        <li class="nav-item">
+          <a href="contact.html" class="nav-link">Contact Us</a>
+        </li>
+        <li class="nav-item">
+          <a href="register.html" class="nav-link">Register</a>
+        </li>
+        <li class="nav-item">
+          <a href="login.html" class="nav-link">Login</a>
+        </li>
+       </ul>
+    </div>
+  </nav>
+
+     </style>
+</head>
+<body>
+
+  <!-- Carousel Background -->
+  <div id="bgcarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="images/hospital.png" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images/h3.jpg" class="d-block w-100" alt="...">
+      </div>
+      <div class="carousel-item">
+        <img src="images/h3.jpg" class="d-block w-100" alt="...">
+      </div>
+    </div>
+  </div>
+  <script>
+let images = ["images/hospital.png", "images/h3.jpg", "images/h3.jpg"];
+let i = 0;
+
+setInterval(() => {
+  i = (i + 1) % images.length;
+  document.getElementById("slide").src = images[i];
+}, 3000); // change every 3 sec
+</script>
+
+  <!-- Sticky Card on Front -->
+  <div class="card sticky-card text-center">
+    <div class="card-body bg-warning">
+      <h5 class="card-title">Welcome!</h5>
+      <p class="card-text">This Is HealthCare+ Hospital.</p>
+      <a href="#" class="btn btn-primary">Explore</a>
+    </div>
+  </div>
+
+
+    <!-- Main Content --><!--Home-->
+<section id="main py-5 bg-light">
+  <div class="container mt-5">
+    <h2 class="text-center mb-4"><b>Available Doctors</b></h2>
+    <p class="text-center"> Doctor's are Available in Hospital HealthCare+</p>
+    <div class="row">
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <img src="images/anjali.jpg" class="card-img-top" alt="Doctor Image">
+            <h5 class="card-title">Dr. Anjali Sharma</h5>
+            <p class="card-text">Cardiologist</p>
+            <a href="booking.html" class="btn btn-primary">Book Slot</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <img src="images/rk.jpg" class="card-img-top" alt="Doctor Image">
+            <h5 class="card-title">Dr. Rakesh Mehta</h5>
+            <p class="card-text">Orthopedics</p>
+            <a href="booking.html" class="btn btn-primary">Book Slot</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow">
+          <div class="card-body">
+            <img src="images/sneha.jpg" class="card-img-top" alt="Doctor Image">
+            <h5 class="card-title">Dr. Sneha Joshi</h5>
+            <p class="card-text">Ophthalmology</p>
+            <a href="booking.html" class="btn btn-primary">Book Slot</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  </section>
+
+      <!--Sevices list-->
+
+      <!-- SERVICES SECTION -->
+<section id="services" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><b>Our Medical Services</b></h2>
+    <p class="text-center text-muted mb-5">We offer a wide range of specialized healthcare services for all ages.</p>
+
+    <div class="row g-4">
+      <!-- Service 1 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-heart-pulse fs-1 text-danger"></i>
+            </div>
+            <h5 class="card-title">Cardiology</h5>
+            <p class="card-text">Expert care for heart-related conditions with modern diagnostic tools.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 2 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-bandaid fs-1 text-primary"></i>
+            </div>
+            <h5 class="card-title">Orthopedics</h5>
+            <p class="card-text">Treatment for bones, joints, and muscles to restore mobility and comfort.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 3 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-eyedropper fs-1 text-success"></i>
+            </div>
+            <h5 class="card-title">Ophthalmology</h5>
+            <p class="card-text">Advanced eye care for vision correction, cataracts, and more.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 4 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-person-bounding-box fs-1 text-warning"></i>
+            </div>
+            <h5 class="card-title">Pediatrics</h5>
+            <p class="card-text">Comprehensive care for infants, children, and adolescents.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 5 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-thermometer-snow fs-1 text-info"></i>
+            </div>
+            <h5 class="card-title">General Medicine</h5>
+            <p class="card-text">Diagnosis and treatment of common illnesses and preventive care.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Service 6 -->
+      <div class="col-md-4">
+        <div class="card h-100 text-center shadow-sm">
+          <div class="card-body">
+            <div class="mb-3">
+              <i class="bi bi-hospital fs-1 text-danger"></i>
+            </div>
+            <h5 class="card-title">Emergency Care</h5>
+            <p class="card-text">24/7 emergency services with fast response and expert trauma care.</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- TEAM PHOTO OR GALLERY -->
+    
+  
+<center>
+    <h2 style="font-weight: bold;">Our Team</h2>
+    <p> Great's Memories wtih our team </p>
+<div class="team-section">
+  <img src="images/team1.jpg" alt="Team">
+  <img src="images/team2.jpg" alt="Team">
+  <img src="images/team3.jpg" alt="Team"><br><br>
+  <img src="images/team4.jpg" alt="Team">
+  <img src="images/team5.jpg" alt="Team">
+  <img src="images/team6.jpg" alt="Team">
+</div>
+</center>
+
+
+
+
+
+
+
+
+<!-- FOOTER SECTION -->
+<footer class="bg-primary text-light pt-5 pb-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Hospital Info -->
+      <div class="col-md-4 mb-2">
+        <h5 class="text-uppercase">HelathCare+ Hospital</h5>
+        <p>Providing quality healthcare with compassion and care for over 25 years.</p>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="col-md-4 mb-2">
+        <h5 class="text-uppercase">Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-light text-decoration-none">Home</a></li>
+          <li><a href="#about" class="text-light text-decoration-none">About</a></li>
+          <li><a href="#services" class="text-light text-decoration-none">Services</a></li>
+          <li><a href="booking.html" class="text-light text-decoration-none">Appointment</a></li>
+          <li><a href="#contact" class="text-light text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-2">
+        <h5 class="text-uppercase">Contact Us</h5>
+        <p><i class="bi bi-geo-alt-fill me-2"></i>123 HealthCare+ Road, Mumbai, MH</p>
+        <p><i class="bi bi-telephone-fill me-2"></i>+91 98765 43210</p>
+        <p><i class="bi bi-envelope-fill me-2"></i>info@healthcarehospital.com</p>
+
+        <!-- Social Icons -->
+        <div class="mt-3">
+          <a href="#" class="text-light me-3"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-twitter"></i></a>
+          <a href="#" class="text-light me-3"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light"><i class="bi bi-youtube"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="bg-light">
+
+    <div class="text-center mb-2">
+      <p class="mb-0">&copy; 2025 HealthCare+ Hospital. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+
+<script>
+  
+</script>
+
+
+</body>
+</html>
